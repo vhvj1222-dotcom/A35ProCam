@@ -46,6 +46,7 @@ dependencies {
     implementation("androidx.camera:camera-view:$cameraxVersion")
     implementation("androidx.camera:camera-extensions:$cameraxVersion")
     implementation("androidx.camera:camera-video:$cameraxVersion")
+    implementation("com.google.mlkit:segmentation-selfie:16.0.0-beta6")
 
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-guava:1.9.0")
 }
