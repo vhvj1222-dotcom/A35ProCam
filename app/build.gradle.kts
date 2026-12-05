@@ -45,6 +45,7 @@ dependencies {
     implementation("androidx.camera:camera-lifecycle:$cameraxVersion")
     implementation("androidx.camera:camera-view:$cameraxVersion")
     implementation("androidx.camera:camera-extensions:$cameraxVersion")
+    implementation("androidx.camera:camera-video:$cameraxVersion")
 
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-guava:1.9.0")
 }
